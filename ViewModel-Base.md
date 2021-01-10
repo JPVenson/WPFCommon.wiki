@@ -13,7 +13,7 @@ This class should be one of the two base classes every ViewModel should inhert. 
 `ViewModelBase` also contains an ChangeTracking mechanism that is covered by the IAcceptPendingChange interface. To use this Interface you must use the SetProperty method to set your properties.
 
 Example:
-```
+```csharp
 ctor()
 {
 	PendingChange += OnPendingChange;
